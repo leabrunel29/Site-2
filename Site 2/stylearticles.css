@@ -1,0 +1,39 @@
+/* stylearticles.css */
+
+/* Fond violet clair */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8dafc; /* violet clair */
+    color: #4a235a; /* texte violet foncé pour contraste */
+    margin: 0;
+    padding: 50px;
+    text-align: center;
+}
+
+/* Titres des articles */
+h1, h2 {
+    color: #6c3483;
+    margin-bottom: 30px;
+}
+
+/* Paragraphes */
+p {
+    color: #4a235a;
+    font-size: 1.1em;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+/* Liens */
+a {
+    color: #8e44ad;
+    text-decoration: none;
+    border-bottom: 1px dotted #8e44ad;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #5b2c6f;
+    border-bottom: 1px solid #5b2c6f;
+}

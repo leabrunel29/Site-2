@@ -1,0 +1,79 @@
+/* ===== FOND ROSE PASTEL ===== */
+body {
+    background: linear-gradient(135deg, #fbc2eb, #fce4ec);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== TITRE ===== */
+h1 {
+    text-align: center;
+    color: #d63384;
+    margin-top: 30px;
+}
+
+/* ===== TABLE FORMULAIRE ===== */
+table {
+    background-color: white;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    animation: apparition 1s ease-in-out;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== CHAMPS ===== */
+input, textarea, select {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+/* Effet au focus */
+input:focus, textarea:focus, select:focus {
+    border-color: #ec407a;
+    box-shadow: 0 0 6px rgba(236,64,122,0.4);
+    outline: none;
+}
+
+/* ===== MENU DÉROULANT STYLÉ ===== */
+select {
+    background-color: #ffe4f0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===== BOUTONS ===== */
+button {
+    background-color: #ec407a;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d81b60;
+    transform: scale(1.1);
+}
+
+/* Espacement */
+td {
+    padding: 8px;
+}

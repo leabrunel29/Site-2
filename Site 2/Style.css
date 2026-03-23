@@ -1,0 +1,71 @@
+/* Style général du body */
+body {
+    background-image: url("fond2.jpg");
+    background-size: cover; /* mieux que 150% */
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Arial', sans-serif;
+    color: #4a235a; /* texte violet foncé pour lisibilité */
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Titres principaux */
+h1 {
+    color: #6c3483;
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px #d2b4de;
+}
+
+h2 {
+    color: #8e44ad;
+    font-size: 2em;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* Paragraphes */
+p {
+    color: #4a235a;
+    background-color: #f3e5f5; /* violet très clair pour contraste */
+    padding: 15px;
+    border-radius: 15px;
+    line-height: 1.6;
+}
+
+/* Classe spéciale */
+.special {
+    background-color: #e8dafc; /* violet clair différent pour mettre en avant */
+}
+
+/* Encadrés div */
+div {
+    border: 3px solid #8e44ad;
+    border-radius: 25px;
+    width: 80%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.8); /* semi-transparent pour voir le fond */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Liens */
+a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    color: #8e44ad;
+    text-decoration: none;
+    border: 2px solid #d2b4de;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background-color: #d2b4de;
+    color: #4a235a;
+    transform: scale(1.05);
+}

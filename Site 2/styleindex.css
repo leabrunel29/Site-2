@@ -1,0 +1,38 @@
+/* styleindex.css */
+
+/* Dégradé violet en fond */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #8e44ad, #9b59b6);
+    color: #f0e6fa;
+    text-align: center;
+    padding: 50px;
+    margin: 0;
+}
+
+/* Titre principal */
+h1 {
+    font-size: 3em;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 5px #5b2c6f;
+}
+
+/* Style des liens */
+a {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    color: #e0c3fc;
+    text-decoration: none;
+    border: 2px solid #d2b4de;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Effet au survol */
+a:hover {
+    background-color: #d2b4de;
+    color: #4a235a;
+    transform: scale(1.05);
+}
